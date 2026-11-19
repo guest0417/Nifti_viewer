@@ -1,0 +1,7 @@
+{
+    "categories": [
+        {"name": "non-IM", "id": 1},
+        {"name": "IM", "id": 2},
+        {"name": "MO", "id": 3}
+    ]
+}
